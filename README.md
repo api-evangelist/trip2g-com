@@ -1,4 +1,4 @@
-# trip2g-com
+# trip2g
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,120 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-trip2g-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://trip2g.com/
+Trip2g provides an open-source, self‑hosted knowledge network for AI agents. It lets teams store, query, and share agent memories, templates, and dashboards via a simple markdown‑based interface. The platform runs as a single Go process, is MIT‑licensed, and includes tools for agent walks, webhooks, and federation across multiple bases.
+
+**Areas:** Knowledge · OpenSource · AI · SelfHosted · Markdown
+
+## trip2g on APIs.io
+
+Everything profiled for trip2g is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trip2g-com/](https://apis.io/providers/trip2g-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Trip2g Documentation API](https://apis.io/apis/trip2g-com/trip2g-documentation-api/) — Provides documentation for the Trip2g self‑hosted knowledge network platform.
+- [trip2g API](https://apis.io/apis/trip2g-com/trip2g-com-api/) — trip2g API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetSystemFederationAdminResponse](https://apis.io/schemas/trip2g-com/trip2g-com-get-system-federation-admin-response/)
+- [PostDebugRunBlockRequest](https://apis.io/schemas/trip2g-com/trip2g-com-post-debug-run-block-request/)
+- [PostDebugRunBlockResponse](https://apis.io/schemas/trip2g-com/trip2g-com-post-debug-run-block-response/)
+- [PostV1ChatCompletionsRequest](https://apis.io/schemas/trip2g-com/trip2g-com-post-v1-chat-completions-request/)
+- [PostV1ChatCompletionsResponse](https://apis.io/schemas/trip2g-com/trip2g-com-post-v1-chat-completions-response/)
+- [PostWebhookRequest](https://apis.io/schemas/trip2g-com/trip2g-com-post-webhook-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trip2G Com Context](https://apis.io/jsonld/trip2g-com/trip2g-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [trip2g API Rules](https://apis.io/rules/trip2g-com/trip2g-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [trip2g Authentication](https://apis.io/security/trip2g-com/trip2g-com-authentication/)
+- [trip2g Domain Security](https://apis.io/security/trip2g-com/trip2g-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trip2g.com/)
+- [Documentation](https://trip2g.com/docs)
+- [Getting started](https://trip2g.com/en/user/getting_started)
+- [Support](https://trip2g.com/en/user/webhooks)
+- [Changelog](https://trip2g.com/en/changelog)
+- [Blog](https://trip2g.com/demo/blog/layout_test)
+
+## API Evangelist rating
+
+**Kin Score 40.8** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 50.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 0.0 |
+
+**Agent readiness 18.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trip2g-com/](https://apis.io/providers/trip2g-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for trip2g: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trip2g-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
